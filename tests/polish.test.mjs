@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {matches,studyStats,validateBackup} from '../src/polish-engine.ts';
+test('accent insensitive multiword search',()=>{assert.equal(matches('ecole ancienne','Mon ancienne école'),true);assert.equal(matches('chat','chien'),false)});
+test('seven day activity counts',()=>{const s=studyStats({'day:2026-12-22:grammar':true,'day:2026-12-21:skill':true,'day:2026-12-21:vocab':false},'2026-12-22');assert.equal(s.days,2);assert.equal(s.activities,2);assert.equal(s.week.length,7)});
+test('backup strips owner and rejects duplicate keys',()=>{const b={version:1,format:'mon-francais-full',learning_items:[],learning_tracker:[{key:'minutes',payload:60,updated_at:'2026-12-22',owner_id:'other'}],practice_attempts:[],review_events:[]};assert.equal(validateBackup(b).learning_tracker[0].owner_id,undefined);b.learning_tracker.push(b.learning_tracker[0]);assert.throws(()=>validateBackup(b))});
