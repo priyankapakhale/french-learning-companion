@@ -27,3 +27,25 @@ button,.action{margin:var(--space-2) var(--space-2) var(--space-2) 0;max-width:1
 @media(min-width:900px){nav{top:calc(var(--header-height) + env(safe-area-inset-top,0px));width:var(--sidebar-width);overflow-y:auto}header{height:calc(var(--header-height) + env(safe-area-inset-top,0px))}header+nav+main{margin-left:var(--sidebar-width);margin-right:auto;width:calc(100% - var(--sidebar-width));max-width:1100px;padding:var(--space-6) clamp(28px,4vw,56px) 80px}main{margin-left:auto;margin-right:auto} .focus-active header+nav+main{margin:auto;width:100%;max-width:760px;padding:28px 24px 60px}}
 @media(max-width:600px){:root{--card-pad:16px;--page-gap:16px}main{padding:24px 16px calc(100px + env(safe-area-inset-bottom,0px))}header{padding-left:16px;padding-right:16px}.header-tools{gap:8px}.header-tools a{min-width:44px;justify-content:center}.header-tools span{display:none}nav{padding-left:max(4px,env(safe-area-inset-left,0px));padding-right:max(4px,env(safe-area-inset-right,0px))}nav a{min-width:0;padding:7px 2px}.today-layout{gap:16px}.today-week span{font-size:10px;overflow-wrap:anywhere}.subnav{margin-bottom:16px}.collection-row{gap:12px}.row-actions button{padding:8px 10px}.hub-grid,.stat-grid,.dashboard-grid{gap:10px}.hub-link{padding:14px}.focus-active main{padding:20px 16px calc(32px + env(safe-area-inset-bottom,0px))}.focus-session,.recall{margin:16px auto;padding:20px}.focus-session h2,.recall h2{font-size:24px}.retention-bars>div{grid-template-columns:75px minmax(0,1fr) 40px}}
 @media(max-width:360px){main{padding-left:12px;padding-right:12px}.collection-row{flex-wrap:wrap}.row-actions{flex-direction:row;flex-wrap:wrap;align-items:center}.today-task{gap:8px}.task-icon{width:32px;height:32px}.today-week{gap:2px}.today-week span{font-size:9px}.hub-link{padding:12px}.brand{font-size:1.1rem}}
+
+/* 8.0.1 — account forms, scoped to onboarding and learning preferences. */
+main:has(> .onboarding-panel){width:100%;max-width:600px;padding-top:clamp(24px,6vh,64px);padding-bottom:32px}
+.account-panel{padding:clamp(20px,4vw,32px)}
+.account-panel > p{color:var(--muted);line-height:1.6;margin:0 0 24px}
+.account-panel .account-form{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin:0;padding:0}
+.account-form > label{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0;margin:0}
+.account-form > label > select,.account-form > label > input{display:block;width:100%;min-width:0;max-width:100%;min-height:44px;margin:0;font-size:16px}
+.account-form > button{width:100%;margin:4px 0 0;min-height:48px}
+.account-form > [role=alert]{margin:0;overflow-wrap:anywhere}
+main:has(> .onboarding-panel) > button.secondary{margin:0;min-height:44px}
+@media(max-width:600px){main:has(> .onboarding-panel){padding:24px 16px calc(24px + env(safe-area-inset-bottom,0px))}.account-panel .account-form{gap:16px}}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+}
