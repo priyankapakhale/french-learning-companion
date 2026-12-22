@@ -3,7 +3,7 @@ import type {SupabaseClient} from '@supabase/supabase-js';
 import {itemSchema,seed,type Item} from './model';
 import {expandedLessons,expandedWords} from './content-pack';
 import {starterItems} from './account-engine';
-import {sessionSchema,exerciseSchema,taskSchema,type Pack} from './session-engine';
+import {sharedSessionSchema,exerciseSchema,taskSchema,type Pack} from './session-engine';
 import {downloadPack} from './session-content';
 import {exercises} from './practice-engine';
 import {tasks} from './skills-engine';
@@ -15,7 +15,7 @@ export function decodeShared(rows:SharedRow[]):Pack{
 }
 export function SharedAdmin({db,uid,published,refresh}:{db:SupabaseClient;uid:string;published:Pack;refresh:()=>Promise<unknown>}){
  const [raw,R]=useState(''),[draft,D]=useState<Pack|null>(null),[busy,B]=useState(false),[message,M]=useState(''),[confirmed,C]=useState(false);
- function preview(){try{const p=sessionSchema.parse(JSON.parse(raw));if(p.completedTopics.length||p.items.some(i=>i.kind==='mistake'))throw Error('Shared packs cannot include mistakes or completed topics.');D(p);C(false);M('Preview ready. Nothing published yet.')}catch(e){D(null);M(String(e))}}
+ function preview(){try{const p=sharedSessionSchema.parse(JSON.parse(raw));if(p.completedTopics.length||p.items.some(i=>i.kind==='mistake'))throw Error('Shared packs cannot include mistakes or completed topics.');D(p);C(false);M('Preview ready. Nothing published yet.')}catch(e){D(null);M(String(e))}}
  async function publish(){if(!draft||!confirmed)return;B(true);try{const {data,error:authError}=await db.auth.getUser();if(authError||data.user?.id!==uid)throw Error('Account changed. Sign in again.');const rows=[...draft.items.map(payload=>({kind:'item',id:payload.id,payload})),...draft.exercises.map(payload=>({kind:'exercise',id:payload.id,payload})),...draft.activities.map(payload=>({kind:'activity',id:payload.id,payload}))];if(!rows.length)throw Error('Pack is empty');const {error}=await db.from('shared_curriculum').upsert(rows.map(r=>({...r,updated_at:new Date().toISOString()})),{onConflict:'kind,id'});if(error)throw Error(error.message);await refresh();D(null);C(false);M('Published successfully. Learners receive updates on refresh.')}catch(e){M(String(e))}finally{B(false)}}
  const starter:Pack={version:2,title:'Standard starter curriculum',items:standardItems,exercises,activities:tasks,completedTopics:[]};
  function edit(p:Pack){R(JSON.stringify(p,null,2));D(null);C(false);M('Edit the JSON, then preview.');}
