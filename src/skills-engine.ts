@@ -1,6 +1,6 @@
 export const modes=['reading','writing','listening','speaking'] as const;
 export type Mode=typeof modes[number];
-export type Task={id:string;mode:Mode;title:string;source?:string;translation?:string;prompt:string;answers?:string[];model?:string;checklist?:string[];picture?:string};
+export type Task={id:string;mode:Mode;title:string;source?:string;translation?:string;prompt:string;answers?:string[];model?:string;checklist?:string[];picture?: 'park'};
 export type SkillResult={id:string;mode:Mode;taskId:string;date:string;answer:string;score:number;total:number;kind:'exact'|'self';title:string};
 export const tasks:Task[]=[
 {id:'r1',mode:'reading',title:'At the library',source:'Emma habite à Lyon. Le samedi, elle va à la bibliothèque avec son frère. Elle cherche un livre sur les animaux. Son frère préfère les journaux.',translation:'Emma lives in Lyon. On Saturday she goes to the library with her brother. She looks for a book about animals. Her brother prefers newspapers.',prompt:'Dans quelle ville habite Emma ?',answers:['Lyon','à Lyon','Elle habite à Lyon']},
