@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {mixedQueue,summarize} from '../src/assessment-engine.ts';import {exercises} from '../src/practice-engine.ts';
+test('mixed queue covers concepts without duplicates',()=>{const q=mixedQueue(exercises,10);assert.equal(q.length,10);assert.equal(new Set(q.map(e=>e.id)).size,10);assert.equal(new Set(q.map(e=>e.concept)).size,7);assert.equal(mixedQueue(exercises,100).length,33)});
+test('strict scoring separates accents and aggregates concepts',()=>{const s=summarize([{concept:'a',grade:'correct'},{concept:'a',grade:'spelling'},{concept:'b',grade:'review'}]);assert.equal(s.score,1);assert.equal(s.total,3);assert.equal(s.spelling,1);assert.deepEqual(s.concepts.a,{score:1,total:2,spelling:1})});

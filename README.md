@@ -14,3 +14,9 @@ Run only `supabase/003.sql` after 001 and 002 have already been applied. Replace
 
 ## Release 2.3
 No database migration. Copy `public/`, `src/`, `index.html`, `package.json`, and `README.md`. Keep your environment and Git metadata. Run npm install, npm test, npm run build. In Settings, apply the A1 content pack. Existing lesson replacements require explicit opt-in; export a content backup first. Existing vocabulary and review IDs are preserved. Install from the browser after deploying over HTTPS. The service worker only handles navigation failures; private data is never cached by it. Offline studying is not supported.
+
+## Release 3.1
+Run only `supabase/004.sql` on the existing database before deployment. Grammar practice includes 33 typed exercises across seven topics, accent helpers, immediate comparison, self-accepted alternatives and cloud-saved recent attempts. Existing data is untouched. The latest 100 attempts are loaded (10 displayed); mixed assessments, practice export, automatic mistake linking and unfinished-session resume are deferred. Run npm install, npm test, npm run build, npm run dev before pushing.
+
+## Release 3.2
+Mixed retention assessments: 10, 20 or 33 questions, delayed feedback, saved results and concept breakdown. Uses existing learning_tracker with assessment-prefixed keys; no SQL migration. Progress includes saved assessment scores and tracker backup includes answers. Incomplete tests are not persisted; leaving the page discards them. Strict automatic scoring may miss valid alternatives. Existing question pool is reused.
