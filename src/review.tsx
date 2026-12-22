@@ -1,9 +1,10 @@
+import {useFocus} from './ui';
 import {useState} from 'react';
 import {Link} from 'react-router-dom';
 import {Card,Rating,ReviewState,schedule} from './review-engine';
 export function ReviewSession({cards,states,save}:{cards:Card[];states:ReviewState[];save:(id:string,card:string,rating:Rating)=>Promise<void>}){
  const [queue]=useState(()=>cards.slice(0,20));const [index,I]=useState(0),[revealed,R]=useState(false),[answer,A]=useState(''),[busy,B]=useState(false),[error,E]=useState(''),[eventId,ID]=useState(()=>crypto.randomUUID());
- const card=queue[index];
+ const card=queue[index];useFocus(!!card);
  if(!card)return <><h1>{index?'Review complete!':'No cards due'}</h1><p>{index?`${index} cards reviewed and saved.`:'Come back when your next cards are due.'}</p><Link to="/review">Back to review</Link></>;
  const previous=states.find(s=>s.card_id===card.id)?.step??null;
  async function rate(rating:Rating){B(true);E('');try{await save(eventId,card.id,rating);I(i=>i+1);R(false);A('');ID(crypto.randomUUID())}catch(e){E(e instanceof Error?e.message:String(e))}finally{B(false)}}

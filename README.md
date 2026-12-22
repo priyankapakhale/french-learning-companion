@@ -39,3 +39,6 @@ Replace src/, tests/, package.json and README.md. No SQL migration. Includes the
 
 ## Release 7.0
 Run `supabase/006.sql` once before deployment. Settings offers system/light/dark appearance and full backup export and merge restore. Search covers all content banks; results for exercises and activities link to their section. Study rhythm counts checked daily activities. Backup includes four database tables, excludes credentials, device-local drafts and audio; restore is atomic and preserves existing IDs. Keep exports private. Theme is device-local. Run npm test and npm run build before deploying.
+
+## Release 7.1 — blue study workspace
+Replace src, public, index.html, package.json and README. No migration. New responsive navigation, blue light/dark tokens, compact collections, pronunciation, structured content editing and focus mode for active grammar, assessment and flashcard sessions. Existing data and routes remain intact. Inter is used when installed locally, with system fallback. Browser speech voices vary. Verify npm run build and test on mobile before deployment.

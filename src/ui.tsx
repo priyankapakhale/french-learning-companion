@@ -1,0 +1,6 @@
+import {useEffect} from 'react';
+import {Link} from 'react-router-dom';
+const paths:Record<string,string>={Today:'M3 10l9-7 9 7v10h-6v-7H9v7H3z',Learn:'M12 6c-3-3-7-3-10-2v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2zm0 0v15',Practice:'M4 20l4-1 12-12-4-4L4 15zM14 5l4 4',Review:'M12 3l10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5',Progress:'M4 20V10m8 10V4m8 16v-7',Search:'M15 15l6 6M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0',Settings:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2'};
+export function Icon({name}:{name:string}){return <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round"><path d={paths[name]||paths.Learn}/></svg>}
+export function Hub({links}:{links:[string,string,string,string][]}){return <div className="hub-grid">{links.map(([path,title,description,icon])=><Link className="hub-link" key={path} to={path}><Icon name={icon}/><strong>{title}</strong><small>{description}</small></Link>)}</div>}
+export function useFocus(active:boolean){useEffect(()=>{if(!active)return;document.body.classList.add('focus-active');return()=>document.body.classList.remove('focus-active')},[active])}
