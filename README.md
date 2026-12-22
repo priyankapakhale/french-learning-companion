@@ -52,3 +52,18 @@ Upgrade directly from 7.2: replace src, tests, package.json and README. No SQL m
 
 ### Release 7.6.1 — spacing polish (package version 0.7.7)
 CSS-only layout refinement plus iOS viewport safe-area support. No database migration or dependency changes. Replace `src/style.css`, `index.html`, and optionally `package.json` and `README.md`. Existing data and application logic are unchanged.
+
+## Release 8.0 — private multi-user foundation
+
+**Upgrade before creating any additional Auth users.** Keep public signups disabled. Export a full backup in 7.6.1 and record your current coverage, latest retention, notes, and due count. In Supabase Authentication > Users verify that the sole existing account is your original account. Run `supabase/007.sql` in SQL Editor. It is transactional and aborts if the initial user count is not exactly one; do not bypass this check if you have multiple existing users. The migration adds an owner-only read-only legacy marker and guarded RPC wrappers. It does not update or delete any existing learning rows. Re-running after successful migration does not mark new users as legacy.
+
+Replace src, tests, package.json, README and add the new migration file; retain .env.local and prior migrations. Run npm install, npm test, npm run build, npm run dev. Sign in as the original account and compare all progress before deploying. If anything differs, stop; do not import a backup or reset data. Roll back the application to 7.6.1 if necessary (do not drop tables). Do not allow new users to use the old application.
+
+After deployment, create a second account in Supabase Authentication > Users > Add user (create user with a temporary password and confirmed email; share credentials securely). Public registration stays disabled. Use a separate browser profile/private window. New users see onboarding and get a private copy of the generic starter notes and vocabulary, plus existing built-in exercises. They start with zero coverage, no scores, no historical mistakes or review events. The first guided action opens the first lesson. Starter content import is conflict-safe and retryable. Account goals are informational; the curriculum remains A1 and study-day timezone remains Asia/Kolkata. Appearance preferences are device-local but account-scoped. Existing original appearance settings are used as fallback. No public signup, self-service password reset, invitation email UI, centralized curriculum publishing, or automatic placement test is included.
+
+### Two-account acceptance test (required before sharing)
+
+- Original account: compare coverage (including any changes since the 44% baseline), retention history, notes, mistakes, flashcards, bookmarks, daily plan, attempts, imported content and preferences with the pre-upgrade snapshot.
+- New account: onboarding, 0% coverage, no historical scores, no personal mistakes, generic notes, no review history; complete a lesson, answer a question, rate a card, bookmark a word and edit a preference.
+- Return to original account: none of the new account's changes should appear. Repeat on the same browser by signing out and signing in; check appearance and drafts. Check direct reads/writes against another user's owner_id are denied by RLS. Check backups from different accounts are rejected in UI. Old unbound backups can only be restored through the legacy account UI. Backups are private files; never share them.
+- Check a second device, mobile layout, and sign-out. Verify no public registration is enabled. SQL migration and live RLS tests have not been executed in the development container.
