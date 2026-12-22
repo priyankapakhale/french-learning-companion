@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {roadmap,baseline,coverage,allocation,localDay,skill} from '../src/planner.ts';
+test('baseline and full coverage',()=>{assert.equal(coverage(baseline),44);assert.equal(coverage(roadmap.map(x=>x[0])),100);assert.equal(coverage([...baseline,'prepositions-de']),47)});test('daily plan',()=>{for(const n of [30,60,90])assert.equal(allocation(n).reduce((a,b)=>a+b),n);assert.equal(localDay(new Date('2026-12-22T20:00:00Z')),'2026-12-23');assert.notEqual(skill('2026-12-22'),skill('2026-12-23'))});

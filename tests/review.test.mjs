@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {schedule,cardsFor,dueCards} from '../src/review-engine.ts';
+const now=new Date('2026-12-22T00:00:00Z');
+test('new intervals and reset',()=>{for(const [r,m] of [['forgot',10],['hard',1440],['good',2880],['easy',5760]])assert.equal(Date.parse(schedule(null,r,now).due_at)-+now,m*60000);assert.equal(schedule(5,'good',now).step,5);assert.equal(schedule(5,'forgot',now).step,-1)});
+test('stable cards and due filtering',()=>{const cards=cardsFor([{id:'x',kind:'word',title:'chat',body:'cat',concept:'nouns'},{id:'y',kind:'mistake',title:'bad',body:'good',concept:'grammar'}]);assert.equal(cards.length,3);assert.equal(dueCards(cards,[{card_id:'x:fr',...schedule(null,'good',now)}],+now).length,2);assert.equal(dueCards(cards,[{card_id:'x:fr',...schedule(null,'good',now)}],+now+3*86400000).length,3)});

@@ -7,3 +7,5 @@ create table public.learning_items (
 );
 alter table public.learning_items enable row level security;
 create policy own_items on public.learning_items for all to authenticated using (owner_id=auth.uid()) with check (owner_id=auth.uid());
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.learning_items to authenticated;
