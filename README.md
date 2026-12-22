@@ -42,3 +42,13 @@ Run `supabase/006.sql` once before deployment. Settings offers system/light/dark
 
 ## Release 7.1 — blue study workspace
 Replace src, public, index.html, package.json and README. No migration. New responsive navigation, blue light/dark tokens, compact collections, pronunciation, structured content editing and focus mode for active grammar, assessment and flashcard sessions. Existing data and routes remain intact. Inter is used when installed locally, with system fallback. Browser speech voices vary. Verify npm run build and test on mobile before deployment.
+
+## Release 7.2
+No SQL migration. Replace src, tests, package.json and README. Today now has five tasks (existing four keys retained, new recall key), adaptive time allocation, editable weekly focus and a next-incomplete-task link. Completion is inferred from saved activity evidence when Today opens, and stored in the tracker; manual overrides take precedence. New lessons and external work are checked manually. The plan is flexible, not a timer or a continuous wizard. Daily summary uses saved scored answers and distinct latest card reviews. Weekly activity denominator is now 35; older four-task days remain unchanged. System font stack replaces Inter. No changes to other learning content.
+
+## Release 7.6
+
+Upgrade directly from 7.2: replace src, tests, package.json and README. No SQL migration. Existing tracker stores bookmarks under `bookmarks`; reading size is device-local. Learn has grammar, vocabulary, present-tense verbs, quick references and saved items. Practice has a separate activity hub; existing topic links redirect to grammar. Review has due-card filters and rating summaries; automatic mistakes are grouped by concept. Progress adds recent retention bars; content management adds type filtering. Cmd/Ctrl+K opens search. No new dependencies. Remaining work: custom multi-topic practice, swipe gestures, lesson resume, bulk archive, and full visual/browser QA.
+
+### Release 7.6.1 — spacing polish (package version 0.7.7)
+CSS-only layout refinement plus iOS viewport safe-area support. No database migration or dependency changes. Replace `src/style.css`, `index.html`, and optionally `package.json` and `README.md`. Existing data and application logic are unchanged.

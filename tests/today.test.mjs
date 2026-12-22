@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {dailyTimes,weeklySchedule,weekday,isDone,nextTask} from '../src/today-engine.ts';
+test('adaptive allocation preserves duration',()=>{for(const n of [30,60,90])for(const w of [0,5])for(const d of [null,0,30]){const t=dailyTimes(n,w,d);assert.equal(t.reduce((a,b)=>a+b),n);assert.ok(t.every(x=>x>0))}});
+test('weekly schedule and overrides',()=>{assert.equal(weekday('2026-12-22'),1);assert.equal(weeklySchedule(null)[1],'Listening');assert.equal(weeklySchedule(Array(7).fill('Speaking'))[1],'Speaking');assert.equal(isDone({'day:d:skill':false},'d','skill',true),false);assert.equal(isDone({},'d','skill',true),true);assert.equal(nextTask([true,false,true]),1);assert.equal(nextTask([true,true]),-1)});
