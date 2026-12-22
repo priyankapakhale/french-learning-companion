@@ -20,3 +20,6 @@ Run only `supabase/004.sql` on the existing database before deployment. Grammar 
 
 ## Release 3.2
 Mixed retention assessments: 10, 20 or 33 questions, delayed feedback, saved results and concept breakdown. Uses existing learning_tracker with assessment-prefixed keys; no SQL migration. Progress includes saved assessment scores and tracker backup includes answers. Incomplete tests are not persisted; leaving the page discards them. Strict automatic scoring may miss valid alternatives. Existing question pool is reused.
+
+### Release 3.3
+No migration required. Replace src, tests, package.json and README.md. Automatic mistake analysis under Review derives findings from saved practice and assessment history, including previous attempts. Cards use stable exercise IDs, become due again after a newer error, and leave the adaptive queue after an accepted answer. Historical manual mistakes remain separate. Blank answers are excluded from analysis; assessment scores are unchanged. Unknown alternatives still require human judgment. Run npm install, npm test, npm run build, npm run dev. Verify a wrong answer appears in analysis and due review, then answer the same exercise correctly and verify history remains. Full build not verified in packaging environment (missing dependencies).
