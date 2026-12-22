@@ -1,0 +1,10 @@
+import type {Exercise} from './practice-engine';
+import type {PracticeResult} from './practice';
+import type {Assessment} from './assessment-engine';
+export function mastery(practice:PracticeResult[], assessments:Assessment[]){
+ const rows=[...practice.map(p=>({id:p.exerciseId,concept:p.concept,ok:p.accepted,date:p.created_at})),...assessments.flatMap(a=>a.answers.map(p=>({id:p.exerciseId,concept:p.concept,ok:p.grade==='correct',date:a.created_at})))].sort((a,b)=>b.date.localeCompare(a.date));
+ const groups=new Map<string,typeof rows>();for(const r of rows){const g=groups.get(r.concept)||[];g.push(r);groups.set(r.concept,g)}
+ return [...groups].map(([concept,g])=>{const recent=g.slice(0,10), distinct=new Set(recent.map(r=>r.id)).size, correct=recent.filter(r=>r.ok).length;return {concept,correct,total:recent.length,distinct,accuracy:correct/recent.length,status:recent.length<5||distinct<3?'Limited evidence':correct/recent.length>=.8?'Strong recent recall':'Needs revision'}}).sort((a,b)=>a.accuracy-b.accuracy);
+}
+export function targeted(pool:Exercise[],practice:PracticeResult[],assessments:Assessment[],count:number){const stats=mastery(practice,assessments);const latest=new Map<string,{ok:boolean,date:string}>();for(const r of [...practice.map(p=>({id:p.exerciseId,ok:p.accepted,date:p.created_at})),...assessments.flatMap(a=>a.answers.map(p=>({id:p.exerciseId,ok:p.grade==='correct',date:a.created_at})))].sort((a,b)=>b.date.localeCompare(a.date))){if(!latest.has(r.id))latest.set(r.id,r)}return [...pool].sort((a,b)=>{const weight=(e:Exercise)=>{const l=latest.get(e.id);return (l&&!l.ok?4:!l?2:0)+(1-(stats.find(s=>s.concept===e.concept)?.accuracy??.5))};return weight(b)-weight(a)||a.id.localeCompare(b.id)}).slice(0,count)}
+export function vocabularyQuestions(items:readonly {id:string;kind:string;title:string;body:string;concept:string}[]):Exercise[]{return items.filter(i=>i.kind==='word').map(i=>({id:'vocab:'+i.id,concept:'vocabulary',prompt:'Translate into French: '+i.body,answers:[i.title.replace(/\s*\([^)]*\)\s*$/,'')],explanation:'Recall the French word with its article when applicable.'}))}

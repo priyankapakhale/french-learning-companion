@@ -1,6 +1,6 @@
 import type {Exercise,Grade} from './practice-engine';
 export type AssessmentAnswer={exerciseId:string;concept:string;prompt:string;submitted:string;expected:string;explanation:string;grade:Grade};
-export type Assessment={id:string;created_at:string;answers:AssessmentAnswer[]};
+export type Assessment={id:string;created_at:string;mode?:string;answers:AssessmentAnswer[]};
 export function mixedQueue(pool:Exercise[],count:number,random=Math.random){
  const shuffle=<T,>(items:T[])=>{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
  const groups=new Map<string,Exercise[]>();for(const e of shuffle(pool)){const g=groups.get(e.concept)||[];g.push(e);groups.set(e.concept,g)}
