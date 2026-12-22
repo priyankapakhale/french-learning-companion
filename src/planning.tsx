@@ -1,3 +1,4 @@
+import {recommendBeginner} from './beginner-engine';
 import {isLegacy,initialResults,completedTopics} from './account-engine';
 import {SkillsSummary} from './skills';
 import React,{useState,useEffect,useRef} from 'react';
@@ -17,7 +18,8 @@ const day=localDay(),minutes=[30,60,90].includes(Number(data.minutes))?Number(da
 const schedule=weeklySchedule(data['weekly-focus']),focus=schedule[weekday(day)],next=roadmap.find(x=>!completed(data).includes(x[0]));
 const todayPractice=practice.filter(r=>localDay(new Date(r.created_at))===day),todayTests=assessments.filter(r=>localDay(new Date(r.created_at))===day),todaySkills=skillResults(data).filter(r=>localDay(new Date(r.date))===day),todayReviews=reviews.filter(r=>localDay(new Date(r.reviewed_at))===day);
 const focusPath=focus==='Assessment'?'/practice/advanced?mode=weekly':focus==='Review'?'/practice/advanced':'/skills/'+focus.toLowerCase();
-const tasks=[['Flashcard review',due===null?'Loading review count':`${due} cards due`,'/review/session','Review'],['Grammar revision',weak?`${weak} questions need attention`:'Previously studied concepts','/practice/advanced','Practice'],['New lesson',next?`Chapter ${next[2]} · ${next[1]}`:'A1 consolidation','/learn','Learn'],['Active practice',`Today's focus: ${focus}`,focusPath,'Practice'],['Vocabulary','8–10 useful words','/practice/advanced?mode=vocabulary','Learn']];
+const foundation=recommendBeginner(data);
+const tasks=[['Flashcard review',due===null?'Loading review count':`${due} cards due`,'/review/session','Review'],['Grammar revision',weak?`${weak} questions need attention`:'Previously studied concepts','/practice/advanced','Practice'],['New lesson',foundation?foundation[1]:next?`Chapter ${next[2]} · ${next[1]}`:'A1 consolidation',foundation?'/learn/beginner':'/learn','Learn'],['Active practice',`Today's focus: ${focus}`,focusPath,'Practice'],['Vocabulary','8–10 useful words','/practice/advanced?mode=vocabulary','Learn']];
 const auto=[due===0&&todayReviews.length>0,todayPractice.length>=5||todayTests.some(r=>r.mode==='targeted'),false,focus==='Assessment'?todayTests.some(r=>r.mode==='weekly'):focus==='Review'?todayTests.some(r=>r.mode==='targeted'):todaySkills.some(r=>r.mode.toLowerCase()===focus.toLowerCase()),todayTests.some(r=>r.mode==='vocabulary')];
 const beginner=!isLegacy(data)&&completed(data).length===0;
 if(beginner){tasks[2][2]="/learn/lesson-present";tasks[1][1]="Optional after your first lesson";}

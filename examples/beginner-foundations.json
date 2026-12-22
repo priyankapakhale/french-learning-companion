@@ -1,0 +1,1075 @@
+{
+  "version": 2,
+  "title": "Beginner foundations — eight modules",
+  "items": [
+    {
+      "id": "beginner-sounds",
+      "kind": "lesson",
+      "title": "01. Alphabet and pronunciation",
+      "concept": "beginner-sounds",
+      "body": "## Learn\n\nFrench uses 26 letters. Learn the sounds rather than reading French as English. É often sounds like the vowel in café; è and ê often have a more open sound. Ou is like the vowel in food; u is different: round your lips while saying ee. Ch usually sounds like sh. Final consonants are often silent, but there are exceptions. Listen and repeat: bonjour, merci, salut, vous. Accents matter in writing.\n\n## Vocabulary\n\n- **bonjour** — hello\n- **merci** — thank you\n- **salut** — hi / bye (informal)\n- **oui** — yes\n- **non** — no\n- **pardon** — sorry / excuse me\n- **chat** — cat\n- **vous** — you (formal or plural)\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "é / è; ou / u; ch; listen before repeating."
+    },
+    {
+      "id": "beginner-sounds-word-1",
+      "kind": "word",
+      "title": "bonjour",
+      "body": "hello",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-2",
+      "kind": "word",
+      "title": "merci",
+      "body": "thank you",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-3",
+      "kind": "word",
+      "title": "salut",
+      "body": "hi / bye (informal)",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-4",
+      "kind": "word",
+      "title": "oui",
+      "body": "yes",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-5",
+      "kind": "word",
+      "title": "non",
+      "body": "no",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-6",
+      "kind": "word",
+      "title": "pardon",
+      "body": "sorry / excuse me",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-7",
+      "kind": "word",
+      "title": "chat",
+      "body": "cat",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-sounds-word-8",
+      "kind": "word",
+      "title": "vous",
+      "body": "you (formal or plural)",
+      "concept": "beginner-sounds"
+    },
+    {
+      "id": "beginner-greetings",
+      "kind": "lesson",
+      "title": "02. Greetings and introductions",
+      "concept": "beginner-greetings",
+      "body": "## Learn\n\nBonjour is a polite daytime greeting; bonsoir is used in the evening. Salut is informal. Comment allez-vous ? is polite; Ça va ? is informal. Je m’appelle … introduces your name. Enchanté / enchantée means pleased to meet you. Au revoir is goodbye.\n\n## Vocabulary\n\n- **bonsoir** — good evening\n- **au revoir** — goodbye\n- **à bientôt** — see you soon\n- **s’il vous plaît** — please (formal)\n- **ça va** — how are you / it is going\n- **bien** — well\n- **enchanté** — pleased to meet you (masculine)\n- **je m’appelle** — my name is\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "Bonjour ! Je m’appelle Alex. Ça va bien, merci."
+    },
+    {
+      "id": "beginner-greetings-word-1",
+      "kind": "word",
+      "title": "bonsoir",
+      "body": "good evening",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-2",
+      "kind": "word",
+      "title": "au revoir",
+      "body": "goodbye",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-3",
+      "kind": "word",
+      "title": "à bientôt",
+      "body": "see you soon",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-4",
+      "kind": "word",
+      "title": "s’il vous plaît",
+      "body": "please (formal)",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-5",
+      "kind": "word",
+      "title": "ça va",
+      "body": "how are you / it is going",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-6",
+      "kind": "word",
+      "title": "bien",
+      "body": "well",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-7",
+      "kind": "word",
+      "title": "enchanté",
+      "body": "pleased to meet you (masculine)",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-greetings-word-8",
+      "kind": "word",
+      "title": "je m’appelle",
+      "body": "my name is",
+      "concept": "beginner-greetings"
+    },
+    {
+      "id": "beginner-numbers",
+      "kind": "lesson",
+      "title": "03. Numbers and basic expressions",
+      "concept": "beginner-numbers",
+      "body": "## Learn\n\nLearn zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. Then onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt. Age uses avoir: J’ai vingt ans. For prices: Ça coûte combien ?\n\n## Vocabulary\n\n- **zéro** — zero\n- **un** — one\n- **deux** — two\n- **trois** — three\n- **quatre** — four\n- **cinq** — five\n- **dix** — ten\n- **vingt** — twenty\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "0–20; J’ai vingt ans; Ça coûte combien ?"
+    },
+    {
+      "id": "beginner-numbers-word-1",
+      "kind": "word",
+      "title": "zéro",
+      "body": "zero",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-2",
+      "kind": "word",
+      "title": "un",
+      "body": "one",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-3",
+      "kind": "word",
+      "title": "deux",
+      "body": "two",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-4",
+      "kind": "word",
+      "title": "trois",
+      "body": "three",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-5",
+      "kind": "word",
+      "title": "quatre",
+      "body": "four",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-6",
+      "kind": "word",
+      "title": "cinq",
+      "body": "five",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-7",
+      "kind": "word",
+      "title": "dix",
+      "body": "ten",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-numbers-word-8",
+      "kind": "word",
+      "title": "vingt",
+      "body": "twenty",
+      "concept": "beginner-numbers"
+    },
+    {
+      "id": "beginner-pronouns",
+      "kind": "lesson",
+      "title": "04. Subject pronouns",
+      "concept": "beginner-pronouns",
+      "body": "## Learn\n\nJe = I, tu = informal singular you, il = he, elle = she, on = one / we in conversation, nous = we, vous = formal singular or plural you, ils / elles = they. Use ils for a mixed group and elles for an all-feminine group. Je becomes j’ before a vowel or silent h.\n\n## Vocabulary\n\n- **je** — I\n- **tu** — you (informal singular)\n- **il** — he / it\n- **elle** — she / it\n- **on** — one / we (informal)\n- **nous** — we\n- **ils** — they (masculine or mixed)\n- **elles** — they (feminine)\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "je, tu, il/elle/on, nous, vous, ils/elles."
+    },
+    {
+      "id": "beginner-pronouns-word-1",
+      "kind": "word",
+      "title": "je",
+      "body": "I",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-2",
+      "kind": "word",
+      "title": "tu",
+      "body": "you (informal singular)",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-3",
+      "kind": "word",
+      "title": "il",
+      "body": "he / it",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-4",
+      "kind": "word",
+      "title": "elle",
+      "body": "she / it",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-5",
+      "kind": "word",
+      "title": "on",
+      "body": "one / we (informal)",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-6",
+      "kind": "word",
+      "title": "nous",
+      "body": "we",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-7",
+      "kind": "word",
+      "title": "ils",
+      "body": "they (masculine or mixed)",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-pronouns-word-8",
+      "kind": "word",
+      "title": "elles",
+      "body": "they (feminine)",
+      "concept": "beginner-pronouns"
+    },
+    {
+      "id": "beginner-be-have",
+      "kind": "lesson",
+      "title": "05. Être and avoir",
+      "concept": "beginner-be-have",
+      "body": "## Learn\n\nÊtre (to be): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (to have): j’ai, tu as, il a, nous avons, vous avez, ils ont. Use avoir for age and expressions such as avoir faim. Use être for identity and states: Je suis étudiant.\n\n## Vocabulary\n\n- **être** — to be\n- **avoir faim** — to be hungry\n- **avoir soif** — to be thirsty\n- **avoir chaud** — to feel hot\n- **fatigué** — tired (masculine)\n- **content** — happy (masculine)\n- **étudiant** — student (masculine)\n- **ans** — years (of age)\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "Je suis… / J’ai…; nous sommes / nous avons."
+    },
+    {
+      "id": "beginner-be-have-word-1",
+      "kind": "word",
+      "title": "être",
+      "body": "to be",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-2",
+      "kind": "word",
+      "title": "avoir faim",
+      "body": "to be hungry",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-3",
+      "kind": "word",
+      "title": "avoir soif",
+      "body": "to be thirsty",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-4",
+      "kind": "word",
+      "title": "avoir chaud",
+      "body": "to feel hot",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-5",
+      "kind": "word",
+      "title": "fatigué",
+      "body": "tired (masculine)",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-6",
+      "kind": "word",
+      "title": "content",
+      "body": "happy (masculine)",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-7",
+      "kind": "word",
+      "title": "étudiant",
+      "body": "student (masculine)",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-be-have-word-8",
+      "kind": "word",
+      "title": "ans",
+      "body": "years (of age)",
+      "concept": "beginner-be-have"
+    },
+    {
+      "id": "beginner-articles",
+      "kind": "lesson",
+      "title": "06. Gender and articles",
+      "concept": "beginner-articles",
+      "body": "## Learn\n\nFrench nouns have grammatical gender. Learn nouns with their articles. Un livre / une table introduce one thing; le livre / la table refer to a specific thing. L’ replaces le or la before a vowel or silent h: l’école. Des is indefinite plural; les is definite plural. Most nouns add s in the plural.\n\n## Vocabulary\n\n- **un livre** — a book\n- **une table** — a table\n- **une chaise** — a chair\n- **une école** — a school\n- **un stylo** — a pen\n- **une porte** — a door\n- **un sac** — a bag\n- **une pomme** — an apple\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "un/une/des; le/la/l’/les."
+    },
+    {
+      "id": "beginner-articles-word-1",
+      "kind": "word",
+      "title": "un livre",
+      "body": "a book",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-2",
+      "kind": "word",
+      "title": "une table",
+      "body": "a table",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-3",
+      "kind": "word",
+      "title": "une chaise",
+      "body": "a chair",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-4",
+      "kind": "word",
+      "title": "une école",
+      "body": "a school",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-5",
+      "kind": "word",
+      "title": "un stylo",
+      "body": "a pen",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-6",
+      "kind": "word",
+      "title": "une porte",
+      "body": "a door",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-7",
+      "kind": "word",
+      "title": "un sac",
+      "body": "a bag",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-articles-word-8",
+      "kind": "word",
+      "title": "une pomme",
+      "body": "an apple",
+      "concept": "beginner-articles"
+    },
+    {
+      "id": "beginner-regular",
+      "kind": "lesson",
+      "title": "07. Regular present-tense verbs",
+      "concept": "beginner-regular",
+      "body": "## Learn\n\nFor regular -er verbs such as parler, remove -er and add -e, -es, -e, -ons, -ez, -ent. Je parle, tu parles, elle parle, nous parlons, vous parlez, ils parlent. Aimer begins with a vowel: j’aime. The plural -ent ending is usually silent. Aller is irregular.\n\n## Vocabulary\n\n- **parler** — to speak\n- **aimer** — to like / love\n- **habiter** — to live\n- **écouter** — to listen\n- **regarder** — to watch / look at\n- **travailler** — to work\n- **chercher** — to look for\n- **étudier** — to study\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "parler: parle, parles, parle, parlons, parlez, parlent."
+    },
+    {
+      "id": "beginner-regular-word-1",
+      "kind": "word",
+      "title": "parler",
+      "body": "to speak",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-2",
+      "kind": "word",
+      "title": "aimer",
+      "body": "to like / love",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-3",
+      "kind": "word",
+      "title": "habiter",
+      "body": "to live",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-4",
+      "kind": "word",
+      "title": "écouter",
+      "body": "to listen",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-5",
+      "kind": "word",
+      "title": "regarder",
+      "body": "to watch / look at",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-6",
+      "kind": "word",
+      "title": "travailler",
+      "body": "to work",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-7",
+      "kind": "word",
+      "title": "chercher",
+      "body": "to look for",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-regular-word-8",
+      "kind": "word",
+      "title": "étudier",
+      "body": "to study",
+      "concept": "beginner-regular"
+    },
+    {
+      "id": "beginner-everyday",
+      "kind": "lesson",
+      "title": "08. Everyday communication",
+      "concept": "beginner-everyday",
+      "body": "## Learn\n\nCombine greetings, pronouns, articles and verbs. Je parle anglais. J’habite à Lyon. J’aime le café. Je voudrais un café, s’il vous plaît is a useful polite request; learn it as a phrase for now. Je ne comprends pas means I do not understand. Pouvez-vous répéter ? asks someone to repeat.\n\n## Vocabulary\n\n- **le café** — coffee\n- **le thé** — tea\n- **l’eau** — water\n- **le pain** — bread\n- **la maison** — house\n- **le bus** — bus\n- **je voudrais** — I would like\n- **je ne comprends pas** — I do not understand\n\n## Practise\n\nRead the examples aloud, recall the words without looking, then complete the five topic questions. Repeat any missed answers before moving on.",
+      "quick": "Je parle… J’habite… J’aime… Je voudrais…"
+    },
+    {
+      "id": "beginner-everyday-word-1",
+      "kind": "word",
+      "title": "le café",
+      "body": "coffee",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-2",
+      "kind": "word",
+      "title": "le thé",
+      "body": "tea",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-3",
+      "kind": "word",
+      "title": "l’eau",
+      "body": "water",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-4",
+      "kind": "word",
+      "title": "le pain",
+      "body": "bread",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-5",
+      "kind": "word",
+      "title": "la maison",
+      "body": "house",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-6",
+      "kind": "word",
+      "title": "le bus",
+      "body": "bus",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-7",
+      "kind": "word",
+      "title": "je voudrais",
+      "body": "I would like",
+      "concept": "beginner-everyday"
+    },
+    {
+      "id": "beginner-everyday-word-8",
+      "kind": "word",
+      "title": "je ne comprends pas",
+      "body": "I do not understand",
+      "concept": "beginner-everyday"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "beginner-sounds-q-1",
+      "concept": "beginner-sounds",
+      "prompt": "Write the French word for yes.",
+      "answers": [
+        "oui"
+      ],
+      "explanation": "Expected: oui. é / è; ou / u; ch; listen before repeating."
+    },
+    {
+      "id": "beginner-sounds-q-2",
+      "concept": "beginner-sounds",
+      "prompt": "Write the French word for no.",
+      "answers": [
+        "non"
+      ],
+      "explanation": "Expected: non. é / è; ou / u; ch; listen before repeating."
+    },
+    {
+      "id": "beginner-sounds-q-3",
+      "concept": "beginner-sounds",
+      "prompt": "Write café with its accent.",
+      "answers": [
+        "café"
+      ],
+      "explanation": "Expected: café. é / è; ou / u; ch; listen before repeating."
+    },
+    {
+      "id": "beginner-sounds-q-4",
+      "concept": "beginner-sounds",
+      "prompt": "Which letters make the usual sh sound in chat?",
+      "answers": [
+        "ch"
+      ],
+      "explanation": "Expected: ch. é / è; ou / u; ch; listen before repeating."
+    },
+    {
+      "id": "beginner-sounds-q-5",
+      "concept": "beginner-sounds",
+      "prompt": "Write the French word for thank you.",
+      "answers": [
+        "merci"
+      ],
+      "explanation": "Expected: merci. é / è; ou / u; ch; listen before repeating."
+    },
+    {
+      "id": "beginner-greetings-q-1",
+      "concept": "beginner-greetings",
+      "prompt": "Say good evening in French.",
+      "answers": [
+        "bonsoir"
+      ],
+      "explanation": "Expected: bonsoir. Bonjour ! Je m’appelle Alex. Ça va bien, merci."
+    },
+    {
+      "id": "beginner-greetings-q-2",
+      "concept": "beginner-greetings",
+      "prompt": "Say goodbye politely.",
+      "answers": [
+        "au revoir"
+      ],
+      "explanation": "Expected: au revoir. Bonjour ! Je m’appelle Alex. Ça va bien, merci."
+    },
+    {
+      "id": "beginner-greetings-q-3",
+      "concept": "beginner-greetings",
+      "prompt": "Translate: My name is Alex.",
+      "answers": [
+        "Je m’appelle Alex"
+      ],
+      "explanation": "Expected: Je m’appelle Alex. Bonjour ! Je m’appelle Alex. Ça va bien, merci."
+    },
+    {
+      "id": "beginner-greetings-q-4",
+      "concept": "beginner-greetings",
+      "prompt": "Translate: I am well, thank you.",
+      "answers": [
+        "Ça va bien, merci"
+      ],
+      "explanation": "Expected: Ça va bien, merci. Bonjour ! Je m’appelle Alex. Ça va bien, merci."
+    },
+    {
+      "id": "beginner-greetings-q-5",
+      "concept": "beginner-greetings",
+      "prompt": "Say please formally.",
+      "answers": [
+        "s’il vous plaît"
+      ],
+      "explanation": "Expected: s’il vous plaît. Bonjour ! Je m’appelle Alex. Ça va bien, merci."
+    },
+    {
+      "id": "beginner-numbers-q-1",
+      "concept": "beginner-numbers",
+      "prompt": "Write 7 in French.",
+      "answers": [
+        "sept"
+      ],
+      "explanation": "Expected: sept. 0–20; J’ai vingt ans; Ça coûte combien ?"
+    },
+    {
+      "id": "beginner-numbers-q-2",
+      "concept": "beginner-numbers",
+      "prompt": "Write 12 in French.",
+      "answers": [
+        "douze"
+      ],
+      "explanation": "Expected: douze. 0–20; J’ai vingt ans; Ça coûte combien ?"
+    },
+    {
+      "id": "beginner-numbers-q-3",
+      "concept": "beginner-numbers",
+      "prompt": "Write 18 in French.",
+      "answers": [
+        "dix-huit"
+      ],
+      "explanation": "Expected: dix-huit. 0–20; J’ai vingt ans; Ça coûte combien ?"
+    },
+    {
+      "id": "beginner-numbers-q-4",
+      "concept": "beginner-numbers",
+      "prompt": "Write 20 in French.",
+      "answers": [
+        "vingt"
+      ],
+      "explanation": "Expected: vingt. 0–20; J’ai vingt ans; Ça coûte combien ?"
+    },
+    {
+      "id": "beginner-numbers-q-5",
+      "concept": "beginner-numbers",
+      "prompt": "Translate: I am twenty years old.",
+      "answers": [
+        "J’ai vingt ans"
+      ],
+      "explanation": "Expected: J’ai vingt ans. 0–20; J’ai vingt ans; Ça coûte combien ?"
+    },
+    {
+      "id": "beginner-pronouns-q-1",
+      "concept": "beginner-pronouns",
+      "prompt": "Replace Marie with a subject pronoun.",
+      "answers": [
+        "elle"
+      ],
+      "explanation": "Expected: elle. je, tu, il/elle/on, nous, vous, ils/elles."
+    },
+    {
+      "id": "beginner-pronouns-q-2",
+      "concept": "beginner-pronouns",
+      "prompt": "Replace Paul et Marie with a subject pronoun.",
+      "answers": [
+        "ils"
+      ],
+      "explanation": "Expected: ils. je, tu, il/elle/on, nous, vous, ils/elles."
+    },
+    {
+      "id": "beginner-pronouns-q-3",
+      "concept": "beginner-pronouns",
+      "prompt": "Replace Marie et Léa with a subject pronoun.",
+      "answers": [
+        "elles"
+      ],
+      "explanation": "Expected: elles. je, tu, il/elle/on, nous, vous, ils/elles."
+    },
+    {
+      "id": "beginner-pronouns-q-4",
+      "concept": "beginner-pronouns",
+      "prompt": "Which pronoun addresses a stranger politely?",
+      "answers": [
+        "vous"
+      ],
+      "explanation": "Expected: vous. je, tu, il/elle/on, nous, vous, ils/elles."
+    },
+    {
+      "id": "beginner-pronouns-q-5",
+      "concept": "beginner-pronouns",
+      "prompt": "Which pronoun means we in standard written French?",
+      "answers": [
+        "nous"
+      ],
+      "explanation": "Expected: nous. je, tu, il/elle/on, nous, vous, ils/elles."
+    },
+    {
+      "id": "beginner-be-have-q-1",
+      "concept": "beginner-be-have",
+      "prompt": "Je ___ étudiant. (être)",
+      "answers": [
+        "suis"
+      ],
+      "explanation": "Expected: suis. Je suis… / J’ai…; nous sommes / nous avons."
+    },
+    {
+      "id": "beginner-be-have-q-2",
+      "concept": "beginner-be-have",
+      "prompt": "Tu ___ vingt ans. (avoir)",
+      "answers": [
+        "as"
+      ],
+      "explanation": "Expected: as. Je suis… / J’ai…; nous sommes / nous avons."
+    },
+    {
+      "id": "beginner-be-have-q-3",
+      "concept": "beginner-be-have",
+      "prompt": "Nous ___ contents. (être)",
+      "answers": [
+        "sommes"
+      ],
+      "explanation": "Expected: sommes. Je suis… / J’ai…; nous sommes / nous avons."
+    },
+    {
+      "id": "beginner-be-have-q-4",
+      "concept": "beginner-be-have",
+      "prompt": "Vous ___ faim. (avoir)",
+      "answers": [
+        "avez"
+      ],
+      "explanation": "Expected: avez. Je suis… / J’ai…; nous sommes / nous avons."
+    },
+    {
+      "id": "beginner-be-have-q-5",
+      "concept": "beginner-be-have",
+      "prompt": "Ils ___ français. (être)",
+      "answers": [
+        "sont"
+      ],
+      "explanation": "Expected: sont. Je suis… / J’ai…; nous sommes / nous avons."
+    },
+    {
+      "id": "beginner-articles-q-1",
+      "concept": "beginner-articles",
+      "prompt": "Add the indefinite article: ___ table.",
+      "answers": [
+        "une"
+      ],
+      "explanation": "Expected: une. un/une/des; le/la/l’/les."
+    },
+    {
+      "id": "beginner-articles-q-2",
+      "concept": "beginner-articles",
+      "prompt": "Add the definite article: ___ livre.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "Expected: le. un/une/des; le/la/l’/les."
+    },
+    {
+      "id": "beginner-articles-q-3",
+      "concept": "beginner-articles",
+      "prompt": "Add the definite article: ___ école.",
+      "answers": [
+        "l’"
+      ],
+      "explanation": "Expected: l’. un/une/des; le/la/l’/les."
+    },
+    {
+      "id": "beginner-articles-q-4",
+      "concept": "beginner-articles",
+      "prompt": "Make plural: un stylo.",
+      "answers": [
+        "des stylos"
+      ],
+      "explanation": "Expected: des stylos. un/une/des; le/la/l’/les."
+    },
+    {
+      "id": "beginner-articles-q-5",
+      "concept": "beginner-articles",
+      "prompt": "Make plural: la porte.",
+      "answers": [
+        "les portes"
+      ],
+      "explanation": "Expected: les portes. un/une/des; le/la/l’/les."
+    },
+    {
+      "id": "beginner-regular-q-1",
+      "concept": "beginner-regular",
+      "prompt": "Je ___ français. (parler)",
+      "answers": [
+        "parle"
+      ],
+      "explanation": "Expected: parle. parler: parle, parles, parle, parlons, parlez, parlent."
+    },
+    {
+      "id": "beginner-regular-q-2",
+      "concept": "beginner-regular",
+      "prompt": "Tu ___ la musique. (aimer)",
+      "answers": [
+        "aimes"
+      ],
+      "explanation": "Expected: aimes. parler: parle, parles, parle, parlons, parlez, parlent."
+    },
+    {
+      "id": "beginner-regular-q-3",
+      "concept": "beginner-regular",
+      "prompt": "Nous ___ à Paris. (habiter)",
+      "answers": [
+        "habitons"
+      ],
+      "explanation": "Expected: habitons. parler: parle, parles, parle, parlons, parlez, parlent."
+    },
+    {
+      "id": "beginner-regular-q-4",
+      "concept": "beginner-regular",
+      "prompt": "Vous ___ la radio. (écouter)",
+      "answers": [
+        "écoutez"
+      ],
+      "explanation": "Expected: écoutez. parler: parle, parles, parle, parlons, parlez, parlent."
+    },
+    {
+      "id": "beginner-regular-q-5",
+      "concept": "beginner-regular",
+      "prompt": "Elles ___ le français. (étudier)",
+      "answers": [
+        "étudient"
+      ],
+      "explanation": "Expected: étudient. parler: parle, parles, parle, parlons, parlez, parlent."
+    },
+    {
+      "id": "beginner-everyday-q-1",
+      "concept": "beginner-everyday",
+      "prompt": "Translate: I speak English.",
+      "answers": [
+        "Je parle anglais"
+      ],
+      "explanation": "Expected: Je parle anglais. Je parle… J’habite… J’aime… Je voudrais…"
+    },
+    {
+      "id": "beginner-everyday-q-2",
+      "concept": "beginner-everyday",
+      "prompt": "Translate: I live in Lyon.",
+      "answers": [
+        "J’habite à Lyon"
+      ],
+      "explanation": "Expected: J’habite à Lyon. Je parle… J’habite… J’aime… Je voudrais…"
+    },
+    {
+      "id": "beginner-everyday-q-3",
+      "concept": "beginner-everyday",
+      "prompt": "Translate: I like coffee.",
+      "answers": [
+        "J’aime le café"
+      ],
+      "explanation": "Expected: J’aime le café. Je parle… J’habite… J’aime… Je voudrais…"
+    },
+    {
+      "id": "beginner-everyday-q-4",
+      "concept": "beginner-everyday",
+      "prompt": "Translate: I would like a coffee.",
+      "answers": [
+        "Je voudrais un café"
+      ],
+      "explanation": "Expected: Je voudrais un café. Je parle… J’habite… J’aime… Je voudrais…"
+    },
+    {
+      "id": "beginner-everyday-q-5",
+      "concept": "beginner-everyday",
+      "prompt": "Translate: I do not understand.",
+      "answers": [
+        "Je ne comprends pas"
+      ],
+      "explanation": "Expected: Je ne comprends pas. Je parle… J’habite… J’aime… Je voudrais…"
+    }
+  ],
+  "activities": [
+    {
+      "id": "beginner-greetings-reading",
+      "mode": "reading",
+      "title": "Beginner: greetings — reading",
+      "source": "Bonjour ! Je m’appelle Lina. Ça va bien, merci.",
+      "translation": "Hello! My name is Lina. I am well, thank you.",
+      "prompt": "What is the speaker’s name?",
+      "answers": [
+        "Lina"
+      ]
+    },
+    {
+      "id": "beginner-greetings-listening",
+      "mode": "listening",
+      "title": "Beginner: greetings — listening",
+      "source": "Bonjour ! Je m’appelle Lina. Ça va bien, merci.",
+      "translation": "Hello! My name is Lina. I am well, thank you.",
+      "prompt": "What is the speaker’s name?",
+      "answers": [
+        "Lina"
+      ]
+    },
+    {
+      "id": "beginner-greetings-writing",
+      "mode": "writing",
+      "title": "Beginner: greetings — writing",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: greet someone, give your name and say how you are.",
+      "model": "Bonjour ! Je m’appelle Alex. Ça va bien, merci.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I checked accents and spelling"
+      ]
+    },
+    {
+      "id": "beginner-greetings-speaking",
+      "mode": "speaking",
+      "title": "Beginner: greetings — speaking",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: greet someone, give your name and say how you are.",
+      "model": "Bonjour ! Je m’appelle Alex. Ça va bien, merci.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I spoke clearly and practised pronunciation"
+      ]
+    },
+    {
+      "id": "beginner-numbers-reading",
+      "mode": "reading",
+      "title": "Beginner: numbers — reading",
+      "source": "J’ai vingt ans.",
+      "translation": "I am twenty years old.",
+      "prompt": "How old is the speaker? Answer in French.",
+      "answers": [
+        "vingt ans",
+        "vingt",
+        "20 ans"
+      ]
+    },
+    {
+      "id": "beginner-numbers-listening",
+      "mode": "listening",
+      "title": "Beginner: numbers — listening",
+      "source": "J’ai vingt ans.",
+      "translation": "I am twenty years old.",
+      "prompt": "How old is the speaker? Answer in French.",
+      "answers": [
+        "vingt ans",
+        "vingt",
+        "20 ans"
+      ]
+    },
+    {
+      "id": "beginner-numbers-writing",
+      "mode": "writing",
+      "title": "Beginner: numbers — writing",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: state your age.",
+      "model": "J’ai vingt ans.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I checked accents and spelling"
+      ]
+    },
+    {
+      "id": "beginner-numbers-speaking",
+      "mode": "speaking",
+      "title": "Beginner: numbers — speaking",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: state your age.",
+      "model": "J’ai vingt ans.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I spoke clearly and practised pronunciation"
+      ]
+    },
+    {
+      "id": "beginner-regular-reading",
+      "mode": "reading",
+      "title": "Beginner: regular — reading",
+      "source": "Je parle anglais. J’habite à Lyon.",
+      "translation": "I speak English. I live in Lyon.",
+      "prompt": "Which city does the speaker live in?",
+      "answers": [
+        "Lyon",
+        "à Lyon"
+      ]
+    },
+    {
+      "id": "beginner-regular-listening",
+      "mode": "listening",
+      "title": "Beginner: regular — listening",
+      "source": "Je parle anglais. J’habite à Lyon.",
+      "translation": "I speak English. I live in Lyon.",
+      "prompt": "Which city does the speaker live in?",
+      "answers": [
+        "Lyon",
+        "à Lyon"
+      ]
+    },
+    {
+      "id": "beginner-regular-writing",
+      "mode": "writing",
+      "title": "Beginner: regular — writing",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: say which language you speak and where you live.",
+      "model": "Je parle anglais. J’habite à Paris.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I checked accents and spelling"
+      ]
+    },
+    {
+      "id": "beginner-regular-speaking",
+      "mode": "speaking",
+      "title": "Beginner: regular — speaking",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: say which language you speak and where you live.",
+      "model": "Je parle anglais. J’habite à Paris.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I spoke clearly and practised pronunciation"
+      ]
+    },
+    {
+      "id": "beginner-everyday-reading",
+      "mode": "reading",
+      "title": "Beginner: everyday — reading",
+      "source": "Bonjour ! Je voudrais un café, s’il vous plaît.",
+      "translation": "Hello! I would like a coffee, please.",
+      "prompt": "What does the speaker request? Answer in French.",
+      "answers": [
+        "un café",
+        "café"
+      ]
+    },
+    {
+      "id": "beginner-everyday-listening",
+      "mode": "listening",
+      "title": "Beginner: everyday — listening",
+      "source": "Bonjour ! Je voudrais un café, s’il vous plaît.",
+      "translation": "Hello! I would like a coffee, please.",
+      "prompt": "What does the speaker request? Answer in French.",
+      "answers": [
+        "un café",
+        "café"
+      ]
+    },
+    {
+      "id": "beginner-everyday-writing",
+      "mode": "writing",
+      "title": "Beginner: everyday — writing",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: greet someone and politely request a drink.",
+      "model": "Bonjour ! Je voudrais un thé, s’il vous plaît.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I checked accents and spelling"
+      ]
+    },
+    {
+      "id": "beginner-everyday-speaking",
+      "mode": "speaking",
+      "title": "Beginner: everyday — speaking",
+      "prompt": "Produce your own short French response using this topic. Include the same type of information as the model: greet someone and politely request a drink.",
+      "model": "Bonjour ! Je voudrais un thé, s’il vous plaît.",
+      "checklist": [
+        "I included the requested information",
+        "I used the appropriate French words and verb forms",
+        "I spoke clearly and practised pronunciation"
+      ]
+    }
+  ],
+  "completedTopics": []
+}
