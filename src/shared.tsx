@@ -1,0 +1,23 @@
+import {useState} from 'react';
+import type {SupabaseClient} from '@supabase/supabase-js';
+import {itemSchema,seed,type Item} from './model';
+import {expandedLessons,expandedWords} from './content-pack';
+import {starterItems} from './account-engine';
+import {sessionSchema,exerciseSchema,taskSchema,type Pack} from './session-engine';
+import {downloadPack} from './session-content';
+import {exercises} from './practice-engine';
+import {tasks} from './skills-engine';
+export const standardItems=starterItems(seed,expandedLessons,expandedWords);
+export type SharedRow={kind:'item'|'exercise'|'activity';id:string;payload:unknown};
+export function decodeShared(rows:SharedRow[]):Pack{
+ const p:Pack={version:2,title:'Published curriculum',items:[],exercises:[],activities:[],completedTopics:[]};
+ for(const r of rows){if(r.kind==='item'){const i=itemSchema.parse(r.payload);if(i.kind==='mistake')throw Error('Private mistakes cannot be shared');p.items.push(i)}else if(r.kind==='exercise')p.exercises.push(exerciseSchema.parse(r.payload));else p.activities.push(taskSchema.parse(r.payload));}return p;
+}
+export function SharedAdmin({db,uid,published,refresh}:{db:SupabaseClient;uid:string;published:Pack;refresh:()=>Promise<unknown>}){
+ const [raw,R]=useState(''),[draft,D]=useState<Pack|null>(null),[busy,B]=useState(false),[message,M]=useState(''),[confirmed,C]=useState(false);
+ function preview(){try{const p=sessionSchema.parse(JSON.parse(raw));if(p.completedTopics.length||p.items.some(i=>i.kind==='mistake'))throw Error('Shared packs cannot include mistakes or completed topics.');D(p);C(false);M('Preview ready. Nothing published yet.')}catch(e){D(null);M(String(e))}}
+ async function publish(){if(!draft||!confirmed)return;B(true);try{const {data,error:authError}=await db.auth.getUser();if(authError||data.user?.id!==uid)throw Error('Account changed. Sign in again.');const rows=[...draft.items.map(payload=>({kind:'item',id:payload.id,payload})),...draft.exercises.map(payload=>({kind:'exercise',id:payload.id,payload})),...draft.activities.map(payload=>({kind:'activity',id:payload.id,payload}))];if(!rows.length)throw Error('Pack is empty');const {error}=await db.from('shared_curriculum').upsert(rows.map(r=>({...r,updated_at:new Date().toISOString()})),{onConflict:'kind,id'});if(error)throw Error(error.message);await refresh();D(null);C(false);M('Published successfully. Learners receive updates on refresh.')}catch(e){M(String(e))}finally{B(false)}}
+ const starter:Pack={version:2,title:'Standard starter curriculum',items:standardItems,exercises,activities:tasks,completedTopics:[]};
+ function edit(p:Pack){R(JSON.stringify(p,null,2));D(null);C(false);M('Edit the JSON, then preview.');}
+ return <><h1>Shared curriculum</h1><p>Administrator only. Published content is visible to every signed-in learner. Never include personal tutoring notes or identifying information.</p><section><h2>Published library</h2><p>{published.items.length} notes and words · {published.exercises.length} exercises · {published.activities.length} activities</p><button onClick={()=>edit(starter)}>Prepare standard starter content</button><button className="secondary" onClick={()=>edit(published)}>Edit published content</button><button className="secondary" onClick={()=>downloadPack(published)}>Export published library</button></section><section><h2>Prepare publication</h2><p>Import a version 2 content pack or edit its JSON. Matching IDs update shared content; omitted entries remain published. Private overrides remain private.</p><input type="file" accept=".json,application/json" onChange={async e=>{const f=e.target.files?.[0];if(f){if(f.size>5000000){M('File exceeds 5 MB');return}R(await f.text());D(null);C(false)}}}/><textarea aria-label="Shared content JSON" rows={12} value={raw} onChange={e=>{R(e.target.value);D(null);C(false)}}/><button disabled={busy} onClick={preview}>Preview publication</button>{draft&&<><h3>{draft.title}</h3><p>{draft.items.length} notes and words · {draft.exercises.length} exercises · {draft.activities.length} activities</p><details><summary>Inspect all entries</summary>{[...draft.items,...draft.exercises,...draft.activities].map((x,i)=><pre key={i} style={{whiteSpace:'pre-wrap',overflowWrap:'anywhere'}}>{JSON.stringify(x,null,2)}</pre>)}</details><label className="topic-row"><input type="checkbox" checked={confirmed} onChange={e=>C(e.target.checked)}/> I have checked that this contains only shared educational content.</label><button disabled={busy||!confirmed} onClick={()=>void publish()}>{busy?'Publishing…':'Publish to all learners'}</button></>}{message&&<p role="status">{message}</p>}</section></>;
+}
